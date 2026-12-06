@@ -14,6 +14,8 @@ We turn to AI for help with work, advice, and everyday conversation. AI is becom
 
 The site presents my comparison of fourteen AI models on 30 measures in six categories: Sharing and cooperation, Responding to others, Risk and waiting, How choices fit together, How it describes itself, and What conversation feels like. Separately, I also check whether the results stay stable when the question is asked differently.
 
+Grok (xAI) is not included yet. A cost pilot in September 2026 put a full run on Grok 4.7 at about USD 600 in API fees; with the 20% batch discount xAI added later, it would still be about USD 470, more than this independent project can cover for one model. I plan to add Grok once API access or funding allows.
+
 Each measure shows an average and two ranges: one from asking the question differently, and one after further checks, that is, after further changes to details such as the layout of the question or how the options are presented.
 
 The site shows saved research results only: nothing is recalculated in the browser, and there is no overall score or ranking of models. Every page is available in English and Chinese.
