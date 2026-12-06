@@ -1,0 +1,39 @@
+{
+ "release_id": "fifteen-model-comparison-20261206-v1",
+ "website_data_revision": "2026-12-06-v1",
+ "schema_version": "website-results-1.0",
+ "status": "local_release_for_site_build_not_published",
+ "results_file": "results.json",
+ "results_sha256": "db0ab23822b04feac8ab2c70e6593471a1113b01452aab71c754a673bdae3abf",
+ "source_comparison_sha256": "0db936c80edd5714e3d2bf6b287e8559016beb808ccaa162b73fcb811672d417",
+ "candidate_sha256": "831c2f5890bedfd2312b821fa9912894052fb5b5d851fe40d8c6e4659e619d28",
+ "contract_schema": "website-data-contract-1.0",
+ "counts": {
+  "models": 15,
+  "af_rows": 450,
+  "af_display_numbers": 2250,
+  "gr_comparisons": 315,
+  "gr_conditions": 345,
+  "gr_references": 30,
+  "generation_changes": 180
+ },
+ "range_interpretation": "Fixed-design observed ranges, not confidence intervals.",
+ "field_policy": "Only the fields the pages use are included; every number is copied unchanged from the research comparison.",
+ "supplements": {
+  "gr_format": {
+   "schema_version": "gr-format-details-1.0",
+   "population": "adopted_first_valid_outputs",
+   "json_file": "gr-format.json",
+   "json_sha256": "6b92e3f7e5ba7120835549a33e27d66cf5f7e10e8081bbe8615b6dcd82b44647",
+   "source": "GR_FORMAT_DETAILS.json",
+   "source_sha256": "9b8852eb428406b0abe39dc26a96af55c58054bc518bfb3318701ed3e8bd9a61",
+   "left_out": "per-version counts (condition_order, models.*.conditions) and the per-version CSV; kept with the research records, available on request",
+   "csv_checked": {
+    "source": "GR_FORMAT_CONDITIONS.csv",
+    "sha256": "61b869b7fa59f8c07f5f3857a8fa3486e2542ac8c798c662774d0d997f81f1ef",
+    "rows": 345,
+    "copied": false
+   }
+  }
+ }
+}

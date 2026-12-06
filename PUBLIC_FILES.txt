@@ -29,6 +29,9 @@ data/releases/thirteen-model-comparison-20261019-v3/results.json
 data/releases/fourteen-model-comparison-20261202-v1/RELEASE.json
 data/releases/fourteen-model-comparison-20261202-v1/gr-format.json
 data/releases/fourteen-model-comparison-20261202-v1/results.json
+data/releases/fifteen-model-comparison-20261206-v1/RELEASE.json
+data/releases/fifteen-model-comparison-20261206-v1/gr-format.json
+data/releases/fifteen-model-comparison-20261206-v1/results.json
 functions/api/ideas.js
 receiver/ideas_schema.sql
 requirements.txt
